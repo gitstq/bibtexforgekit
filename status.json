@@ -1,0 +1,11 @@
+{
+  "name": "BibtexForgeKit",
+  "note": "去重：已有 status.json 全部 name 及 PromptProof/BrailleForge/LogVeil/SpanCalc/PyDeadwood/FlakePeek/ISBNKit 无 BibTeX 工具、无功能重复；web 搜索 github bibtexforgekit 无精确名命中，保留原名。完成：零依赖 Python BibTeX 解析（嵌套花括号/引号/数字/@string 宏/#拼接）/格式化/按 key·年份·作者·标题排序/字段校验与重复 key 检测/简易引用文本/CLI，47 个 unittest 全过且全新复制目录复跑通过，MIT + 三语 README，本地 git 3 条 Angular 提交、无远程未推送，待发布",
+  "progress": 100,
+  "slug": "bibtexforgekit",
+  "stage": "待发布",
+  "tests_passed": 47,
+  "tests_total": 47,
+  "topic": "BibTeX 文献工具：解析条目与字段、格式化、排序、校验与重复 key 检测、转简易引用文本、CLI",
+  "updated_at": "2026-12-30T14:24:55+08:00"
+}
